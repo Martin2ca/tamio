@@ -3,15 +3,29 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Tamio | تلویزیون فارسی</title>
-<meta name="description" content="تماشای زنده کانال‌های فارسی و ایرانی، هر جای دنیا">
+<title>Tamio | تلویزیون فارسی زنده — ۶۴ کانال رایگان برای ایرانیان خارج از کشور</title>
+<meta name="description" content="Tamio — تماشای زنده و رایگان ۶۴ کانال فارسی‌زبان برای ایرانیان خارج از کشور: ایران اینترنشنال، بی‌بی‌سی فارسی، صدای آمریکا، رادیو فردا، شبکه دژ، MBC Persia، تپش و شبکه‌های ایران. بدون ثبت‌نام، روی تلویزیون، موبایل و کامپیوتر. Free Persian TV live for Iranians abroad.">
+<link rel="canonical" href="https://tamiotv.com/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tamio">
+<meta property="og:locale" content="fa_IR">
+<meta property="og:url" content="https://tamiotv.com/">
+<meta property="og:title" content="Tamio | تلویزیون فارسی زنده، هر جای دنیا">
+<meta property="og:description" content="۶۴ کانال فارسی‌زبان زنده و رایگان برای ایرانیان خارج از کشور — بدون ثبت‌نام، روی تلویزیون، موبایل و کامپیوتر.">
+<meta property="og:image" content="https://tamiotv.com/logo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tamio | تلویزیون فارسی زنده، هر جای دنیا">
+<meta name="twitter:description" content="۶۴ کانال فارسی‌زبان زنده و رایگان برای ایرانیان خارج از کشور — بدون ثبت‌نام.">
+<meta name="twitter:image" content="https://tamiotv.com/logo.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","@id":"https://tamiotv.com/#website","url":"https://tamiotv.com/","name":"Tamio","alternateName":"تامیو — تلویزیون فارسی","inLanguage":"fa","description":"Free live Persian TV for Iranians abroad: 64 Persian-language channels, no sign-up, on TV, phone and computer."},
+{"@type":"Organization","@id":"https://tamiotv.com/#org","name":"Tamio","url":"https://tamiotv.com/","logo":"https://tamiotv.com/logo.png","sameAs":["https://t.me/tamiotv","https://www.instagram.com/tamiotv/","https://github.com/Martin2ca/tamio","https://ko-fi.com/tamio"]}
+]}
+</script>
 <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
 <link rel="apple-touch-icon" sizes="192x192" href="logo.png">
-<meta property="og:title" content="Tamio | تلویزیون فارسی">
-<meta property="og:description" content="تماشای زنده کانال‌های فارسی و ایرانی، هر جای دنیا">
-<meta property="og:image" content="logo.png">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="logo.png">
 <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.13/dist/hls.min.js"></script>
 <style>
@@ -32,8 +46,8 @@ header{display:flex;justify-content:space-between;align-items:center;padding:24p
 .hero h1{font-size:37px;line-height:1.35}.hero p{color:#e0f2fe;margin-top:10px;font-size:19px;line-height:1.8}
 button{border:1px solid var(--line);cursor:pointer;color:var(--text);background:var(--chip);padding:12px 24px;min-height:48px;border-radius:999px;font-size:17px;font-weight:700;transition:.18s}
 button:hover{transform:translateY(-1px)}
-button:focus,.card:focus,input:focus,select:focus{outline:4px solid var(--gold);outline-offset:3px;position:relative;z-index:3}
-button:focus{transform:scale(1.05)}
+button:focus,.tgLink:focus,.card:focus,input:focus,select:focus{outline:4px solid var(--gold);outline-offset:3px;position:relative;z-index:3}
+button:focus,.tgLink:focus{transform:scale(1.05)}
 .card:focus{transform:scale(1.04);border-color:var(--gold);box-shadow:0 0 0 4px var(--gold),0 22px 42px #101a2e33}
 .play{background:#fbbf24;color:#231a04;border:0;font-size:21px;padding:16px 36px;white-space:nowrap;box-shadow:0 12px 26px #0003}
 .tools{display:flex;gap:14px;align-items:center;padding:6px 4vw;flex-wrap:wrap}
@@ -62,7 +76,10 @@ h2 .count{font-size:16px;color:var(--muted);font-weight:600}
 footer{margin:10px 4vw 34px;padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:16px}
 footer b{color:var(--gold)}
 .topnav{display:flex;gap:10px;flex-wrap:wrap}
-.topnav button{padding:10px 20px;font-size:16px}
+.topnav button,.topnav .tgLink{padding:10px 20px;font-size:16px}
+.tgLink{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);cursor:pointer;color:var(--text);background:var(--chip);padding:12px 24px;min-height:48px;border-radius:999px;font-size:17px;font-weight:700;transition:.18s;text-decoration:none}
+.tgLink:hover{transform:translateY(-1px)}
+.info .tgLink{background:#229ed9;color:#fff;border-color:#229ed9;margin-top:4px}
 .topnav .donateNav{background:#fbbf24;color:#231a04;border-color:#fbbf24}
 .info{margin:8px 4vw 26px;padding:34px;border-radius:28px;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);line-height:2}
 .info h2{padding:0 0 12px}
@@ -78,7 +95,7 @@ footer b{color:var(--gold)}
 #cryptoAddr{direction:ltr;unicode-bidi:embed;word-break:break-all;font-size:16px;background:#00000044;border-radius:10px;padding:10px 14px;margin:10px 0}
 #copyCrypto{background:#ffffff22;color:#fff;border-color:#ffffff44}
 .footlinks{display:flex;gap:10px;flex-wrap:wrap}
-.footlinks button{padding:8px 18px;font-size:15px;min-height:48px}
+.footlinks button,.footlinks .tgLink{padding:8px 18px;font-size:15px;min-height:48px}
 #player{position:fixed;inset:0;background:#000;display:none;z-index:9}
 #player.open{display:block}
 #player video{width:100%;height:100%;background:#000;object-fit:contain}
@@ -135,7 +152,7 @@ footer b{color:var(--gold)}
  .info{margin-left:64px;margin-right:64px;padding:48px}
  .info p{font-size:25px}.info .muted{font-size:22px}
  #donateBtn{font-size:27px;padding:20px 48px}
- .topnav button{font-size:21px}
+ .topnav button,.topnav .tgLink{font-size:21px}
  #bar{font-size:34px;padding:28px 64px}#bar button,#quality{font-size:21px;min-height:60px}
  #overlay h3{font-size:42px}#overlay p{font-size:26px}
  #muteHint{font-size:28px;padding:18px 38px;bottom:56px}
@@ -149,6 +166,7 @@ footer b{color:var(--gold)}
 <div class="headside">
 <nav class="topnav" aria-label="درباره و حمایت">
 <button id="aboutNav">درباره ما</button>
+<a class="tgLink" href="https://t.me/tamiotv" target="_blank" rel="noopener noreferrer">✈️ کانال تلگرام</a>
 <button id="donateNav" class="donateNav">❤️ حمایت مالی</button>
 </nav>
 <button id="themeBtn" aria-label="تغییر حالت روشن و تیره">🌙</button>
@@ -166,11 +184,15 @@ footer b{color:var(--gold)}
 </div>
 <div id="msg" role="status" aria-live="polite">در حال پیدا کردن کانال‌های زنده...</div>
 <main id="rows"></main>
+<noscript><p style="padding:20px 4vw;line-height:2">Tamio — تلویزیون فارسی زنده و رایگان برای ایرانیان خارج از کشور. برای تماشای ۶۴ کانال فارسی‌زبان (ایران اینترنشنال، بی‌بی‌سی فارسی، صدای آمریکا، رادیو فردا، شبکه دژ، MBC Persia، تپش، پرشیانا و شبکه‌های ایران) جاوااسکریپت مرورگر را فعال کنید. Free live Persian TV at tamiotv.com — please enable JavaScript to watch.</p></noscript>
 <section class="info" id="about" aria-labelledby="aboutTitle">
 <h2 id="aboutTitle" tabindex="-1">درباره ما</h2>
 <p>Tamio را برای ایرانیان عزیز خارج از کشور ساختم؛ برای همه ما که دور از خانه‌ایم، اما دلمان هنوز با زبان فارسی، خبرها، سریال‌ها و صدای آشنای شبکه‌های فارسی‌زبان گرم می‌شود. <span class="heart">❤️</span></p>
 <p>می‌دانم پیدا کردن یک پخش زنده سالم، بدون ثبت‌نام و بدون گشتن بین ده‌ها سایت و لینک خراب، چقدر خسته‌کننده است. برای همین Tamio را ساده ساختم: کانال را انتخاب می‌کنی و تماشا می‌کنی؛ روی تلویزیون، موبایل یا کامپیوتر، هر جای دنیا که باشی.</p>
 <p class="muted">Tamio یک پروژه مستقل و شخصی است و به هیچ شبکه تلویزیونی وابسته نیست. پخش کانال‌ها از منابع عمومی اینترنت انجام می‌شود و ممکن است گاهی یک کانال موقتاً قطع یا در کشوری محدود باشد؛ ما مرتب لینک‌ها را بررسی و به‌روز می‌کنیم تا تجربه تماشا برای شما عزیزان راحت‌تر بماند.</p>
+<p class="muted">در Tamio می‌توانید شبکه‌های خبری فارسی مثل ایران اینترنشنال، بی‌بی‌سی فارسی، صدای آمریکا (VOA)، رادیو فردا، ایران‌وایر، سیمای آزادی و شبکه دژ، شبکه‌های سرگرمی مثل MBC Persia، تپش، تپش ۲، کانال یک و پارس تی‌وی، شبکه‌های موسیقی و پرشیانا، و شبکه‌های داخل ایران مثل شبکه یک، دو، سه، چهار، ورزش، نسیم، تماشا، نمایش، افق، پویا، مستند، قرآن، تهران، خبر (IRINN)، پرس تی‌وی و آی‌فیلم را زنده و رایگان تماشا کنید. <span dir="ltr">Tamio is a free Persian TV website for Iranians living abroad — watch 64 live Persian-language channels with no sign-up on your TV, phone or computer.</span></p>
+<p>برای خبر کانال‌های جدید و رفع قطعی‌ها، در کانال تلگرام Tamio همراهمان باشید:</p>
+<a class="tgLink" href="https://t.me/tamiotv" target="_blank" rel="noopener noreferrer">✈️ کانال تلگرام</a>
 </section>
 <section class="info" id="donate" aria-labelledby="donateTitle">
 <h2 id="donateTitle" tabindex="-1">حمایت مالی</h2>
@@ -191,6 +213,7 @@ footer b{color:var(--gold)}
 <div>© Tamio</div>
 <nav class="footlinks" aria-label="پیوندهای پایین صفحه">
 <button id="aboutFoot">درباره ما</button>
+<a class="tgLink" href="https://t.me/tamiotv" target="_blank" rel="noopener noreferrer">✈️ کانال تلگرام</a>
 <button id="donateFoot">❤️ حمایت مالی</button>
 </nav>
 <div>Design by <b>Martin</b></div>
@@ -231,7 +254,8 @@ const SOURCES=[
 "https://raw.githubusercontent.com/shayanline/iptv-iran/main/playlists/iran-compat.m3u",
 "https://iptv-org.github.io/iptv/languages/fas.m3u",
 "https://iptv-org.github.io/iptv/countries/ir.m3u",
-"https://iman-py.github.io/open-tv-atlas/playlists/fas/all.m3u"];
+"https://iman-py.github.io/open-tv-atlas/playlists/fas/all.m3u",
+"https://raw.githubusercontent.com/shayanline/iptv-iran/main/playlists/iran-all-streams.m3u"];
 /* [نام فارسی, دسته, نام انگلیسی, الگوی تطبیق در پلی‌لیست] */
 const WANT=[
 ["ایران اینترنشنال","خبر","Iran International",/Iran International/i],
@@ -241,6 +265,7 @@ const WANT=[
 ["رادیو فردا","خبر","Radio Farda",/Radio Farda/i],
 ["ایران‌وایر","خبر","IranWire",/IranWire/i],
 ["سیمای آزادی","خبر","Simaye Azadi",/Simaye Azadi/i],
+["شبکه دژ","خبر","Dej TV",/^Dej TV/i],
 ["MBC Persia","سرگرمی","MBC Persia",/MBC Persia/i],
 ["جم تی‌وی","سرگرمی","GEM TV",/^GEM( TV| Entertainment)/i],
 ["منوتو","سرگرمی","Manoto",/Manoto/i],
@@ -266,25 +291,30 @@ const WANT=[
 new RegExp("Persiana "+n+"\\b","i")]));
 /* شبکه‌های داخل ایران همیشه آخر صفحه اول */
 WANT.push(
-["شبکه یک","شبکه‌های ایران","IRIB 1",/^IRIB 1/i],
-["شبکه دو","شبکه‌های ایران","IRIB 2",/^IRIB 2/i],
-["شبکه سه","شبکه‌های ایران","IRIB 3",/^IRIB 3/i],
-["شبکه چهار","شبکه‌های ایران","IRIB 4",/^IRIB 4/i],
+["شبکه یک","شبکه‌های ایران","IRIB 1",/^IRIB (TV)?1\b/i],
+["شبکه دو","شبکه‌های ایران","IRIB 2",/^IRIB (TV)?2\b/i],
+["شبکه سه","شبکه‌های ایران","IRIB 3",/^IRIB (TV)?3\b/i],
+["شبکه چهار","شبکه‌های ایران","IRIB 4",/^IRIB (TV)?4\b/i],
 ["شبکه ورزش","شبکه‌های ایران","Varzesh",/Varzesh/i],
-["شبکه نسیم","شبکه‌های ایران","Nasim",/^Nasim/i],
-["شبکه تماشا","شبکه‌های ایران","Tamasha",/^Tamasha/i],
+["شبکه نسیم","شبکه‌های ایران","Nasim",/^(IRIB )?Nasim/i],
+["شبکه تماشا","شبکه‌های ایران","Tamasha",/^(IRIB )?Tamasha/i],
 ["شبکه نمایش","شبکه‌های ایران","Namayesh",/Namayesh/i],
 ["شبکه افق","شبکه‌های ایران","Ofogh",/Ofogh/i],
-["شبکه پویا","شبکه‌های ایران","Pooya",/^Pooya TV \(/i],
+["شبکه پویا","شبکه‌های ایران","Pooya",/^(IRIB )?Pooya( TV| &| \()/i],
 ["شبکه مستند","شبکه‌های ایران","IRIB Mostanad",/Mostanad/i],
-["شبکه قرآن","شبکه‌های ایران","Quran TV",/Quran TV/i],
-["شبکه تهران","شبکه‌های ایران","Tehran TV",/Tehran TV/i],
-["شبکه خبر","شبکه‌های ایران","IRINN",/^IRINN( \|| \(1080)/i],
+["شبکه قرآن","شبکه‌های ایران","Quran TV",/Quran( TV)?( \|| \()/i],
+["شبکه تهران","شبکه‌های ایران","Tehran TV",/(Tehran TV|IRIB TV5)/i],
+["شبکه خبر","شبکه‌های ایران","IRINN",/^IRINN( \|| \()/i],
 ["پرس تی‌وی","شبکه‌های ایران","Press TV",/^Press TV( \|| \()/i],
-["آی‌فیلم","شبکه‌های ایران","iFilm",/^iFilm( Persian| \|)/i],
+["آی‌فیلم","شبکه‌های ایران","iFilm",/^iFilm( Persian| \||$)/i],
 ["آی‌فیلم ۲","شبکه‌های ایران","iFilm 2",/^iFilm 2/i]);
 /* آدرس‌های تأییدشده دستی (ParsaTV) — اول امتحان می‌شوند */
-const EXTRA_URLS={"تپش":["https://hls.tapeshtv.live/hls/stream.m3u8"]};
+const EXTRA_URLS={"تپش":["https://hls.tapeshtv.live/hls/stream.m3u8"],
+"MBC Persia":["https://hls.mbcpersia.live/hls/stream.m3u8"],
+"شبکه دژ":["https://rdejhls.wns.live/hls/stream.m3u8"],
+"پرس تی‌وی":["https://live.presstv.co.uk/hls/presstv.m3u8"],
+"آی‌فیلم":["https://live.presstv.co.uk/hls/ifilmfa_4_482/index.m3u8","https://live.presstv.co.uk/hls/ifilmfa.m3u8"],
+"آی‌فیلم ۲":["https://live.presstv.co.uk/hls/ifilm2_4_482/index.m3u8","https://live.presstv.co.uk/hls/ifilm2.m3u8"]};
 const CATS=["همه","علاقه‌مندی","اخیر","خبر","سرگرمی","موسیقی","پرشیانا","شبکه‌های ایران"];
 const store={
  get(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v===null?d:v}catch(e){return d}},
@@ -336,7 +366,7 @@ function fetchOne(src){
  if(window.fetch&&window.AbortController){
   const ctrl=new AbortController();
   const t=setTimeout(()=>ctrl.abort(),10000);
-  return fetch(src,{signal:ctrl.signal}).then(res=>{
+  return fetch(src+(src.indexOf("?")>-1?"&":"?")+"t="+Date.now(),{signal:ctrl.signal,cache:"no-store"}).then(res=>{
    clearTimeout(t);
    if(!res.ok)throw new Error(res.status);
    return res.text();
@@ -345,7 +375,7 @@ function fetchOne(src){
  /* مرورگرهای قدیمی تلویزیون بدون fetch */
  return new Promise((resolve,reject)=>{
   const x=new XMLHttpRequest();
-  x.open("GET",src,true);x.timeout=10000;
+  x.open("GET",src+(src.indexOf("?")>-1?"&":"?")+"t="+Date.now(),true);x.timeout=10000;
   x.onload=()=>{(x.status>=200&&x.status<300)?resolve(x.responseText):reject(new Error(x.status))};
   x.onerror=()=>reject(new Error("network"));
   x.ontimeout=()=>reject(new Error("timeout"));
@@ -372,9 +402,59 @@ function parsePlaylist(text,found){
   }else if(line&&!line.startsWith("#"))name="";
  }
 }
-async function load(){
- drawCats();
- $("rows").innerHTML='<div class="skel" aria-hidden="true">'+("<div></div>".repeat(8))+"</div>";
+
+/* --- خودترمیمی منابع: رتبه‌بندی با سابقه پخش موفق + پروب سلامت --- */
+function health(){return store.get("tamioHealth",{})}
+function markHealth(url,ok){
+ const h=health();const e=h[url]||{ok:0,bad:0,last:0};
+ if(ok){e.ok++;e.last=Date.now()}else e.bad++;
+ h[url]=e;store.set("tamioHealth",h);
+}
+function rankUrls(ch){
+ const h=health();
+ ch.urls=ch.urls.slice(0,10).sort((a,b)=>{
+  const ea=h[a]||{ok:0,bad:0,last:0},eb=h[b]||{ok:0,bad:0,last:0};
+  const sa=ea.ok*3-ea.bad*2+(ea.last?1:0),sb=eb.ok*3-eb.bad*2+(eb.last?1:0);
+  return sb-sa;});
+}
+function probeUrl(url){
+ /* مانیفست + اولین واریانت را چک می‌کند تا محدودیت CORS سگمنت/واریانت معلوم شود */
+ if(!window.fetch)return Promise.resolve(null);
+ const ctrl=window.AbortController?new AbortController():null;
+ const t=setTimeout(()=>{if(ctrl)ctrl.abort()},6000);
+ const opt=ctrl?{signal:ctrl.signal,cache:"no-store"}:{cache:"no-store"};
+ return fetch(url,opt).then(r=>{
+  if(!r.ok)throw new Error(r.status);
+  return r.text().then(txt=>{
+   if(txt.indexOf("#EXTM3U")===-1)throw new Error("not-hls");
+   const lines=txt.split("\n").map(x=>x.trim());
+   let variant="";
+   for(let i=0;i<lines.length;i++){
+    if(lines[i].indexOf("#EXT-X-STREAM-INF")===0){
+     for(let j=i+1;j<lines.length;j++)if(lines[j]&&lines[j][0]!=="#"){variant=lines[j];break}
+     break}}
+   if(!variant){clearTimeout(t);return true}
+   const vurl=new URL(variant,r.url).href;
+   return fetch(vurl,opt).then(r2=>{clearTimeout(t);
+    if(!r2.ok)throw new Error(r2.status);return true});
+  });
+ }).catch(()=>{clearTimeout(t);return false});
+}
+function probeChannel(ch){
+ /* فقط کانال انتخاب‌شده؛ سبک برای تلویزیون */
+ if(!ch||!ch.urls.length)return;
+ Promise.all(ch.urls.slice(0,6).map(u=>probeUrl(u).then(ok=>({u:u,ok:ok}))))
+ .then(res=>{
+  let changed=false;
+  res.forEach(r=>{if(r.ok===true){markHealth(r.u,true);changed=true}
+   else if(r.ok===false){markHealth(r.u,false);changed=true}});
+  if(changed)rankUrls(ch);
+ });
+}
+let lastLoad=0;
+async function load(keepUi){
+ drawCats();lastLoad=Date.now();
+ if(!keepUi)$("rows").innerHTML='<div class="skel" aria-hidden="true">'+("<div></div>".repeat(8))+"</div>";
  const results=await Promise.all(SOURCES.map(src=>fetchOne(src).then(v=>({status:"fulfilled",value:v}),e=>({status:"rejected",reason:e}))));
  const found=new Map();let ok=0;
  for(const r of results)if(r.status==="fulfilled"){ok++;parsePlaylist(r.value,found)}
@@ -382,6 +462,7 @@ async function load(){
   if(!ch){const w=WANT.find(x=>x[0]===n);if(w){ch={name:w[0],cat:w[1],en:w[2],urls:[],logo:""};found.set(n,ch)}}
   if(ch)ch.urls=EXTRA_URLS[n].concat(ch.urls.filter(u=>!EXTRA_URLS[n].includes(u)));}
  channels=WANT.map(w=>found.get(w[0])).filter(Boolean);
+ channels.forEach(rankUrls);
  if(!channels.length){
   $("rows").innerHTML="";
   $("msg").innerHTML="لیست کانال‌ها لود نشد. اینترنت رو چک کن و دوباره تلاش کن.<br>"+
@@ -577,36 +658,54 @@ function play(name){
  $("player").classList.add("open");
  showBar();
  needUnmute=false;$("muteHint").classList.remove("show");
+ probeChannel(ch);
  tryUrl();
  focusEl($("video"));
 }
+let watchTimer=null;
 function tryUrl(){
  const ch=current,v=$("video");
  showOverlay('<div class="spin"></div><h3>'+esc(ch.name)+"</h3><p>در حال وصل شدن"+
   (ch.urls.length>1?" (منبع "+(urlIdx+1).toLocaleString("fa-IR")+" از "+
    ch.urls.length.toLocaleString("fa-IR")+")":"")+"...</p>");
  if(hls){hls.destroy();hls=null}
+ if(watchTimer){clearTimeout(watchTimer);watchTimer=null}
  v.volume=store.get("tamioVol",1);v.muted=!!store.get("tamioMuted",false);
- const nextOrFail=()=>{
-  if(urlIdx+1<ch.urls.length){urlIdx++;tryUrl()}
-  else if(retries<1){retries++;urlIdx=0;setTimeout(tryUrl,1500)}
-  else overlayFail();};
  const url=ch.urls[urlIdx];
- if(window.Hls&&Hls.isSupported()){
+ let settled=false;
+ const succeed=()=>{if(settled)return;settled=true;
+  if(watchTimer)clearTimeout(watchTimer);
+  markHealth(url,true);rankUrls(ch);hideOverlay();attemptPlay();};
+ const nextOrFail=()=>{
+  if(settled)return;settled=true;
+  if(watchTimer)clearTimeout(watchTimer);
+  markHealth(url,false);
+  if(urlIdx+1<ch.urls.length){urlIdx++;retries=0;tryUrl()}
+  else{probeChannel(ch);overlayFail();}};
+ /* نگهبان: اگر منبع در ۱۲ ثانیه جواب نداد، منبع بعدی */
+ watchTimer=setTimeout(nextOrFail,12000);
+ const native=v.canPlayType("application/vnd.apple.mpegurl")||
+              v.canPlayType("application/x-mpegURL");
+ if(native){
+  /* پخش داخلی تلویزیون/سافاری مشمول CORS نیست؛ برای تلوبیون حیاتی است */
+  v.src=url;
+  v.oncanplay=succeed;
+  v.onerror=()=>{
+   if(window.Hls&&Hls.isSupported()&&!settled){settled=false;startHls()}
+   else nextOrFail();};
+ }else if(window.Hls&&Hls.isSupported())startHls();
+ else overlayUnsupported();
+ function startHls(){
+  if(hls)hls.destroy();
   hls=new Hls({maxBufferLength:30,backBufferLength:30,enableWorker:false,capLevelToPlayerSize:true});
   hls.loadSource(url);hls.attachMedia(v);
-  hls.on(Hls.Events.MANIFEST_PARSED,()=>{hideOverlay();setupQuality();attemptPlay()});
+  hls.on(Hls.Events.MANIFEST_PARSED,()=>{setupQuality();succeed()});
   hls.on(Hls.Events.ERROR,(e,d)=>{
-   if(!d.fatal)return;
+   if(!d.fatal||settled)return;
    if(d.type===Hls.ErrorTypes.NETWORK_ERROR&&retries<1){retries++;hls.startLoad()}
    else if(d.type===Hls.ErrorTypes.MEDIA_ERROR&&retries<1){retries++;hls.recoverMediaError()}
    else nextOrFail();});
- }else if(v.canPlayType("application/vnd.apple.mpegurl")||
-          v.canPlayType("application/x-mpegURL")){
-  v.src=url;
-  v.oncanplay=()=>{hideOverlay();attemptPlay()};
-  v.onerror=nextOrFail;
- }else overlayUnsupported();
+ }
 }
 function setupQuality(){
  const q=$("quality");
@@ -659,7 +758,7 @@ $("video").addEventListener("volumechange",e=>{
  store.set("tamioVol",e.target.volume);store.set("tamioMuted",e.target.muted)});
 function focusables(){
  const els=document.querySelectorAll(
-  "#themeBtn,.topnav button,#continueBtn,#cats button,#search,#retryBtn,.card,.info h2,#donateBtn:not(:disabled),#copyCrypto,.footlinks button");
+  "#themeBtn,.topnav button,.topnav .tgLink,#continueBtn,#cats button,#search,#retryBtn,.card,.info h2,#donateBtn:not(:disabled),#copyCrypto,.info .tgLink,.footlinks button,.footlinks .tgLink");
  const out=[];
  for(let i=0;i<els.length;i++){
   const el=els[i];
@@ -758,6 +857,9 @@ document.addEventListener("keydown",e=>{
  }
 });
 load();
+setInterval(()=>{if(Date.now()-lastLoad>6*3600*1000)load(true)},30*60*1000);
+document.addEventListener("visibilitychange",()=>{
+ if(!document.hidden&&Date.now()-lastLoad>6*3600*1000)load(true);});
 </script>
 </body>
 </html>
